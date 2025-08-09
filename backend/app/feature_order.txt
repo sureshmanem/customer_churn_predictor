@@ -1,0 +1,15 @@
+Age
+Tenure
+UsageFrequency
+SupportCalls
+PaymentDelay
+TotalSpend
+LastInteraction
+Gender_Female
+Gender_Male
+SubscriptionType_Basic
+SubscriptionType_Premium
+SubscriptionType_Standard
+ContractLength_Annual
+ContractLength_Monthly
+ContractLength_Quarterly
